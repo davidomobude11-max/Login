@@ -1,16 +1,17 @@
-# flutter_learning
+Flutter Login Demo
 
-A new Flutter project.
+This is a simple Flutter app that demonstrates how to create a basic login screen using text fields and a button. It’s a little project aimed at making loging in easy and that its very clear.
 
-## Getting Started
+Features
+Two text fields: one for username and one for password
+A login button (floating action button)
+SnackBar messages to show feedback (for example, when fields are empty or when login is successful)
+How It Works
+The app starts with main() and runs the MyApp widget.
+MyApp sets up the app theme and opens the MyHomePage.
+Inside MyHomePage, users can type their username and password.
+When the login button is pressed:
+If any field is empty, a SnackBar shows a warning.
+Otherwise, it displays a welcome message with the username.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Just a simple login ui.
