@@ -1,0 +1,86 @@
+<MyLayout>:
+    orientation: "vertical"
+    padding: 10
+    spacing: 10
+
+    GridLayout:
+        id: calculator
+        rows: 6
+
+        spacing: 10
+
+        # Display area
+        BoxLayout:
+            TextInput:
+                id: calc_input
+                font_size: 32
+                multiline: False
+
+        # Row 1
+        BoxLayout:
+            spacing: 10
+            Button:
+                text: "7"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "8"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "9"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "+"
+                on_press: root.button_press(self.text)
+    # Row 2
+        BoxLayout:
+            spacing: 10
+            Button:
+                text: "4"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "5"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "6"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "-"
+                on_press: root.button_press(self.text)
+    # Row 3
+        BoxLayout:
+            spacing: 10
+            Button:
+                text: "1"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "2"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "3"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "*"
+                on_press: root.button_press(self.text)
+
+        # Row 4
+        BoxLayout:
+            spacing: 10
+            Button:
+                text: "AC"
+                on_press: root.clear_text()
+            Button:
+                text: "0"
+                on_press: root.button_press(self.text)
+            Button:
+                text: "="
+                on_press: root.equals()
+            Button:
+                text: "/"
+                on_press: root.button_press(self.text)
+
+        # Row 5
+        BoxLayout:
+            Button:
+                font_size: 20
+                text: "Clean"
+                on_press: root.remove_last()
